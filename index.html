@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>박진희 | Premium Portfolio</title>
+    <!-- Google Fonts & Pretendard -->
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css" />
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- GSAP & ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">JINHEE</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <!-- 배경 이미지를 CSS 백그라운드로 처리 (Parallax 효과를 위해) -->
+        <div class="hero-bg" style="background-image: url('홈배경사진/배경.jpg');"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h2 class="hero-subtitle">Welcome to my world</h2>
+            <h1 class="hero-title">박진희</h1>
+            <div class="hero-line"></div>
+            <p class="hero-desc">Discover my passions and moments.</p>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+            <p>Scroll Down</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-text-wrapper">
+                <h3 class="section-heading">About Me</h3>
+                <h2 class="about-main-text">
+                    <span class="word">런닝,</span> 
+                    <span class="word">독서,</span> 
+                    <span class="word">드라마를</span> 
+                    <span class="word">좋아해.</span>
+                </h2>
+                <p class="about-sub-text">일상을 특별하게 만드는 작은 순간들을 사랑합니다.<br>매일 달리고, 읽으며, 새로운 이야기를 만납니다.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="gallery-header">
+                <h3 class="section-heading dark">My Gallery</h3>
+                <p class="section-desc">나의 소중한 순간들</p>
+            </div>
+            <div class="masonry-grid">
+                <div class="grid-item">
+                    <div class="img-wrapper">
+                        <img src="내사진/1.jpg" alt="Gallery Image 1">
+                        <div class="img-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                </div>
+                <div class="grid-item">
+                    <div class="img-wrapper">
+                        <img src="내사진/2.jpg" alt="Gallery Image 2">
+                        <div class="img-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                </div>
+                <div class="grid-item">
+                    <div class="img-wrapper">
+                        <img src="내사진/3.jpg" alt="Gallery Image 3">
+                        <div class="img-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-box">
+                <h3 class="section-heading">Let's Connect</h3>
+                <p>제 이야기에 관심이 있으시다면 언제든 연락주세요.</p>
+                <a href="mailto:pjh2480@naver.com" class="email-btn">
+                    <i class="fas fa-envelope"></i> pjh2480@naver.com
+                </a>
+            </div>
+        </div>
+        <footer>
+            <p>&copy; 2026 Park Jin Hee. All rights reserved.</p>
+        </footer>
+    </section>
+
+    <!-- Custom Cursor (Optional Premium Touch) -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
